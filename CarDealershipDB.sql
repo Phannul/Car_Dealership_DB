@@ -66,7 +66,7 @@ INSERT INTO dealerships (name, address, phone) VALUES
 ('Premium Motors', '987 Elm St', '555-333-4444'),
 ('Budget Cars', '55 Pine Ave', '555-777-8888');
 
-INSERT INTO vehicles (VIN, make, model, year, color, mileage, price, SOLD) VALUES
+INSERT INTO vehicles (VIN, make, model, year, color, mileage, price, SOLD, dealership_id) VALUES
 ('1HGCM82633A000001', 'Honda', 'Civic', 2019, 'Blue', 34000, 18000, FALSE,1),
 ('2FAFP71W85X100002', 'Ford', 'Mustang', 2020, 'Red', 12000, 32000, FALSE,1),
 ('JH4KA8170MC000003', 'Acura', 'Legend', 2021, 'Black', 8000, 40000, TRUE,2),
